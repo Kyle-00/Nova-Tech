@@ -48,7 +48,7 @@ Nova-tech/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/Kyle-00/novatech-landing-page.git
+git clone https://github.com/Kyle-00/Nova-Tech
 ```
 
 ### Open Project
@@ -102,7 +102,7 @@ This project can be deployed using GitHub Pages.
 Live site format:
 
 ```plaintext
-https://yourusername.github.io/novatech-landing-page/
+https://kyle-00.github.io/Nova-Tech/
 ```
 
 ---
